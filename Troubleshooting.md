@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Issue: Feeds are not read regularly
 
 Feeds are read [once every hour by a cron job](https://github.com/itk-event-database/event-database-api/blob/develop/.platform.app.yaml#L71). 
